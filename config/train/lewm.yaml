@@ -1,0 +1,47 @@
+defaults:
+  - _self_
+  - launcher: local
+  - data: pusht
+  - model: lewm
+
+output_model_name: qqworld
+subdir: ${hydra:runtime.choices.data}-${loss.mode}-${now:%Y%m%d_%H%M%S_%f}
+stop_after_epoch: 10
+
+num_workers: 6
+train_split: 0.9
+seed: 3072
+img_size: 224
+embed_dim: 192
+history_size: 3
+
+trainer:
+  max_epochs: 100
+  devices: 1
+  accelerator: gpu
+  precision: bf16
+  gradient_clip_val: 1.0
+
+loader:
+  batch_size: 128
+  num_workers: ${num_workers}
+  persistent_workers: True
+  prefetch_factor: 3
+  pin_memory: True
+
+optimizer:
+  type: AdamW
+  lr: 5e-5
+  weight_decay: 1e-3
+
+num_preds: 1
+
+loss:
+  mode: qq  # qq or qq_queue
+  weight: 3.5
+  qq:
+    kwargs:
+      num_proj: 1024
+      eps: 1e-8
+  qq_queue:
+    queue_size: 2

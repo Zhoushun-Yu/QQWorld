@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+outputs/
+multirun/
+lightning_logs/
+wandb/
+/.vscode/
+/datasets/
+/checkpoints/
+/results/
+/assets/
