@@ -1,9 +1,9 @@
 <div align="center">
 
-# QQWorld: Quantile-Quantile Matching for World Model Regularization
+# QQWorld: Quantile-Quantile Matching for World Model Regularization (AAAI 2027)
 
 **Zhoushun Yu, Xiaoyu Hu\*, Xiangyu Xu\***  
-<sub>\*Corresponding authors</sub>
+<sub>\*Corresponding author</sub>
 
 [![arXiv](https://img.shields.io/badge/arXiv-2607.28415-b31b1b.svg)](https://arxiv.org/abs/2607.28415)
 [![Checkpoints](https://img.shields.io/badge/Checkpoints-Google%20Drive-4285F4.svg)](https://drive.google.com/drive/folders/1cu_shSoA_PjaNEbxcZvEPmRCC7KUHMVG)
@@ -116,11 +116,11 @@ python eval.py -m --config-name=pusht policy=pusht/weights.pt seed=42,100,2026,3
 If you find QQWorld useful, please consider citing our paper.
 
 ```bibtex
-@article{yu2026qqworld,
+@inproceedings{yu2027qqworld,
   title={QQWorld: Quantile-Quantile Matching for World Model Regularization},
   author={Yu, Zhoushun and Hu, Xiaoyu and Xu, Xiangyu},
-  journal={arXiv preprint arXiv:2607.28415},
-  year={2026}
+  booktitle={Proceedings of the AAAI Conference on Artificial Intelligence},
+  year={2027}
 }
 ```
 
